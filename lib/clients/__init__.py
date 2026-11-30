@@ -100,4 +100,3 @@ for file in clients_dir.iterdir():
             PROTOCOL_CLIENTS[pluginClass.PLUGIN_NAME] = pluginClass
     except Exception as e:
         LOG.debug(str(e))
-
